@@ -2,8 +2,9 @@ class Solution {
 public:
     int minimumAverageDifference(vector<int>& nums) {
         int n=nums.size();
-        vector<int>dif(n,0);
         long long sum=0;
+        int val=INT_MAX;
+        int ind=-1;
         for(int i=0;i<nums.size();i++)
         {
             sum+=nums[i];
@@ -22,20 +23,13 @@ public:
                ab=abs((int)((ls)/(n-1-i))-(int)((ss)/(i+1)));
 
             }
-            
-            dif[i]=ab;
-        }
-        int ind=-1;
-        int val=INT_MAX;
-        for(int i=0;i<n;i++)
-        {
-            if(dif[i]<val)
+            if(ab<val)
             {
                 ind=i;
-                val=dif[i];
+                val=ab;
             }
+       
         }
-
        return ind; 
     }
 };
