@@ -2,7 +2,7 @@ class Solution {
 public:
     vector<int> arrayChange(vector<int>& nums, vector<vector<int>>& operations) {
         unordered_map<int,int>mpp;
-        vector<int>numss(nums.size(),0);
+    
         for(int i=0;i<nums.size();i++)
         {
             mpp[nums[i]]=i;
@@ -16,9 +16,9 @@ public:
         }
         for(auto it: mpp)
         {
-            numss[it.second]=it.first;
+            nums[it.second]=it.first;
         }
         
-        return numss;
+        return nums;
     }
 };
