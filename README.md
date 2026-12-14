@@ -803,6 +803,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/RaviYadav4018/LeetCode/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/RaviYadav4018/LeetCode/tree/master/1148-article-views-i) |
 | [1179-reformat-department-table](https://github.com/RaviYadav4018/LeetCode/tree/master/1179-reformat-department-table) |
+| [1211-queries-quality-and-percentage](https://github.com/RaviYadav4018/LeetCode/tree/master/1211-queries-quality-and-percentage) |
 | [1757-recyclable-and-low-fat-products](https://github.com/RaviYadav4018/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Bucket Sort
 |  |
