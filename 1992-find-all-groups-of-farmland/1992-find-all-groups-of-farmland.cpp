@@ -1,6 +1,6 @@
 class Solution {
 public:
-    void findland(int i,int j, int &r1,int &r2,int &c1,int &c2,vector<vector<int>>& land,vector<vector<int>>& vist, vector<int>delr, vector<int>delc)
+    void findland(int i,int j, int &r1,int &r2,int &c1,int &c2,vector<vector<int>>& land,vector<vector<int>>& vist, vector<int>&delr, vector<int>&delc)
     {
         int m=land.size();
         int n=land[0].size();
