@@ -1,46 +1,87 @@
+class DisjointSet{
+    
+    public:
+    vector<int>parent,rank,size;
+     DisjointSet(int n)
+     {
+        parent.resize(n+1);
+        rank.resize(n+1,0);
+        size.resize(n+1,1);
+        for(int i=0;i<=n;i++)
+        {
+            parent[i]=i;
+        }
+     }
+     int finduparent(int x)
+     {
+        if(parent[x]==x) return x;
+
+        return parent[x]=finduparent(parent[x]);
+     }
+     void unionbyrank(int u,int v)
+     {
+        int ulp_u=finduparent(u);
+        int ulp_v=finduparent(v);
+        if(ulp_u==ulp_v) return;
+
+        if(size[ulp_u]<size[ulp_v])
+        {
+            parent[ulp_u]=ulp_v;
+        }
+        else if(size[ulp_u]>size[ulp_v])
+        {
+             parent[ulp_v]=ulp_u;
+        }
+        else
+        {
+             parent[ulp_v]=ulp_u;
+             rank[ulp_u]++;
+        }
+     }
+     void unionbysize(int u,int v)
+     {
+        int ulp_u=finduparent(u);
+        int ulp_v=finduparent(v);
+        if(ulp_u==ulp_v) return;
+        if(size[ulp_u]<size[ulp_v])
+        {
+            parent[ulp_u]=ulp_v;
+            size[ulp_v]+=size[ulp_u];
+        }
+        else
+        {
+             parent[ulp_v]=ulp_u;
+            size[ulp_u]+=size[ulp_v];
+        }
+     }
+
+};
 class Solution {
 public:
-    void dfs(int node,vector<int>arr[],vector<int>&vis)
-    {
-        vis[node]=1;
-        for(auto it:arr[node])
-        {
-            if(vis[it]==0)
-            {
-                dfs(it,arr,vis);
-            }
-        }
-    }
- 
     int findCircleNum(vector<vector<int>>& isConnected) {
-        int m=isConnected.size();
-        int n=isConnected[0].size();
-        vector<int>arr[m];
-        vector<int>vis(m,0);
-        int cnt=0;
-        for(int i=0;i<m;i++)
+        int n=isConnected.size();
+        DisjointSet  ds(n);
+        for(int i=0;i<n;i++)
         {
             for(int j=0;j<n;j++)
             {
-                if(i!=j&&isConnected[i][j]==1)
+                if(isConnected[i][j]==1)
                 {
-                    arr[i].push_back(j);
-                    arr[j].push_back(i);
+                    ds.unionbysize(i,j);
                 }
-                 
             }
         }
-    
-        for(int i=0;i<m;i++)
+
+        int cnt=0;
+
+        for(int i=0;i<n;i++)
         {
-            if(vis[i]==0)
+            if(ds.finduparent(i)==i)
             {
-                dfs(i,arr,vis);
                 cnt++;
             }
         }
-     
 
-       return cnt; 
+        return cnt;
     }
 };
