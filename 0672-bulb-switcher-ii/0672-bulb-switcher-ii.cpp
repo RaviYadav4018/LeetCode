@@ -1,6 +1,7 @@
 class Solution {
 public:
     int flipLights(int n, int presses) {
+        // bkl question no need to do this
         if(presses == 0) return 1;
 
         if(n == 1) return 2;
