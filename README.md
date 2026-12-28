@@ -222,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/RaviYadav4018/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/RaviYadav4018/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/RaviYadav4018/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/RaviYadav4018/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -496,6 +497,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/RaviYadav4018/LeetCode/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/RaviYadav4018/LeetCode/tree/master/3364-minimum-positive-sum-subarray) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/RaviYadav4018/LeetCode/tree/master/3737-count-subarrays-with-majority-element-i) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/RaviYadav4018/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Tree
 |  |
 | ------- |
