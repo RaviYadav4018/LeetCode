@@ -6,7 +6,7 @@ public:
         vector<int>lig(n+1,0);
         
 
-
+       
         for(int i=0;i<n;i++)
         {
             if(lights[i]>0)
@@ -15,6 +15,7 @@ public:
                 int end=min(n-1,i+lights[i]);
 
                 lig[st]++;
+                //
                 lig[end+1]--;
             }
         }
