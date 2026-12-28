@@ -3,9 +3,7 @@ public:
     string removeOuterParentheses(string s) {
 
         string ans="";
-        string ss="";
          int n=s.size();
-         vector<string>res;
          int cnt=0;
 
         for(int i=0;i<n;i++)
@@ -13,24 +11,20 @@ public:
             if(s[i]=='(')
             {
                 cnt++;
-                ans+=s[i];
+               if(cnt>1) ans.push_back(s[i]);
             }
             else
             {
                 cnt--;
-                ans+=s[i];
-                if(cnt==0)
+               
+                if(cnt>0)
                 {
-                    res.push_back(ans);
-                    ans="";
+                    ans.push_back(s[i]);
                 }
             }
         }
-        for(int i=0;i<res.size();i++)
-        {
-            ss+=res[i].substr(1,res[i].size()-2);
-        }
+       
                 
-        return ss;
+        return ans;
     }
 };
