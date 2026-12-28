@@ -16,14 +16,10 @@ public:
             else
             {
                 cnt--;
+                if(cnt>0) ans.push_back(s[i]);
                
-                if(cnt>0)
-                {
-                    ans.push_back(s[i]);
-                }
             }
         }
-       
                 
         return ans;
     }
