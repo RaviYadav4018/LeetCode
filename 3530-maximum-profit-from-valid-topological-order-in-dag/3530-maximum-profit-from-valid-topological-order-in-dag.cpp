@@ -1,5 +1,6 @@
 class Solution {
 public:
+// very good question must try
 
     int solve(int pos, int n, vector<vector<int>>& adj,
               vector<int>& indegree, vector<int>& vist,
