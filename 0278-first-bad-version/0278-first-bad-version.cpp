@@ -4,24 +4,26 @@
 class Solution {
 public:
     int firstBadVersion(int n) {
-        int i=1;
-        while(i<=n)
+        if(n==0 ||(n==1 && isBadVersion(n))) return n;
+
+        int l=1;
+        int r=n;
+        int ans=-1;
+        while(l<=r)
         {
-            if(isBadVersion(i))
+            int mid=l+(r-l)/2;
+            if(isBadVersion(mid))
             {
-                if(i==1) return i;
-                else 
-                {
-                    if(isBadVersion(i-1)) return i-1;
-                    else return i;
-                }
+                ans=mid;
+                r=mid-1;
             }
             else
             {
-                i=i+2;
+                l=mid+1;
             }
         }
-        if(isBadVersion(n)) return n;
-        return -1;
+        return ans;
+
+       
     }
 };
